@@ -125,37 +125,74 @@
         "nano": 0.00003333333
     },
     "chat": {
+        "gpt-5": {
+            "promptPrice": 0.00125,
+            "cachedPromptPrice": 0.000125,
+            "completionPrice": 0.01
+        },
+        "gpt-5-mini": {
+            "promptPrice": 0.00025,
+            "cachedPromptPrice": 0.000025,
+            "completionPrice": 0.002
+        },
+        "gpt-5-nano": {
+            "promptPrice": 0.00005,
+            "cachedPromptPrice": 0.000005,
+            "completionPrice": 0.0004
+        },
+        "gpt-5-chat-latest": {
+            "promptPrice": 0.00125,
+            "cachedPromptPrice": 0.000125,
+            "completionPrice": 0.01
+        },
+        "gpt-5-codex": {
+            "promptPrice": 0.00125,
+            "cachedPromptPrice": 0.000125,
+            "completionPrice": 0.01
+        },
+        "gpt-5-pro": {
+            "promptPrice": 0.015,
+            "completionPrice": 0.12
+        },
         "gpt-4.1-nano-2025-04-14": {
             "promptPrice": 0.0001,
+            "cachedPromptPrice": 0.000025,
             "completionPrice": 0.0004
         },
         "gpt-4.1-nano": {
             "promptPrice": 0.0001,
+            "cachedPromptPrice": 0.000025,
             "completionPrice": 0.0004
         },
         "gpt-4.1-mini-2025-04-14": {
             "promptPrice": 0.0004,
+            "cachedPromptPrice": 0.0001,
             "completionPrice": 0.0016
         },
         "gpt-4.1-mini": {
             "promptPrice": 0.0004,
+            "cachedPromptPrice": 0.0001,
             "completionPrice": 0.0016
         },
         "gpt-4.1-2025-04-14": {
             "promptPrice": 0.002,
+            "cachedPromptPrice": 0.0005,
             "completionPrice": 0.008
         },
         "gpt-4.1": {
             "promptPrice": 0.002,
+            "cachedPromptPrice": 0.0005,
             "completionPrice": 0.008
         },
         "gpt-4o": {
-            "promptPrice": 0.0005,
-            "completionPrice": 0.0015
+            "promptPrice": 0.0025,
+            "cachedPromptPrice": 0.00125,
+            "completionPrice": 0.01
         },
         "gpt-4o-2024-08-06": {
             "promptPrice": 0.0025,
-            "completionPrice": 0.010
+            "cachedPromptPrice": 0.00125,
+            "completionPrice": 0.01
         },
         "gpt-4o-2024-05-13": {
             "promptPrice": 0.005,
@@ -163,10 +200,12 @@
         },
         "gpt-4o-mini": {
             "promptPrice": 0.00015,
+            "cachedPromptPrice": 0.000075,
             "completionPrice": 0.0006
         },
         "gpt-4o-mini-2024-07-18": {
             "promptPrice": 0.00015,
+            "cachedPromptPrice": 0.000075,
             "completionPrice": 0.0006
         },
         "o1-mini": {
